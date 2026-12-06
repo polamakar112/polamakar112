@@ -1,16 +1,25 @@
-## Hi there 👋
+# Pola Makar
 
-<!--
-**polamakar112/polamakar112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Cybersecurity student at Beni Suef National University, Faculty of Computers and Artificial Intelligence (graduating 2027). I am working toward penetration testing and network security.
 
-Here are some ideas to get you started:
+## What I am working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- My graduation project: security for an IoT build (in progress)
+- Web application security and Linux labs from my NTI and ITI coursework
+- Writing up what I study here, repo by repo
+
+## Coursework and certificates
+
+- NTI: Penetration Testing and Application Security (G7)
+- ITI: Cyber Security, 126 hours
+- Cisco NetAcad: Introduction to Cybersecurity, November 2026
+- Also completed: Ethical Hacking, Network Security, Red Hat, Virtualization, Huawei, Computer Network Fundamentals
+
+## Repositories
+
+- [web-app-security-notes](https://github.com/polamakar112/web-app-security-notes): OWASP Top 10 study notes and lab writeups from my courses
+
+## Elsewhere
+
+- LinkedIn: [pola-makar-3a4a01387](https://www.linkedin.com/in/pola-makar-3a4a01387)
+- Email: mqarbwla@gmail.com
