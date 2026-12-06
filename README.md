@@ -4,7 +4,6 @@ Final-year Cybersecurity student at Beni Suef National University, Faculty of Co
 
 ## What I am working on
 
-- My graduation project: security for an IoT build (in progress)
 - Web application security and Linux coursework from NTI and ITI
 - Writing up what I study here, repo by repo
 
@@ -18,6 +17,8 @@ Final-year Cybersecurity student at Beni Suef National University, Faculty of Co
 ## Repositories
 
 - [web-app-security-notes](https://github.com/polamakar112/web-app-security-notes): OWASP Top 10 study notes from my courses
+- [python-security-scripts](https://github.com/polamakar112/python-security-scripts): small Python scripts I wrote to practise security basics
+- [linux-and-network-labs](https://github.com/polamakar112/linux-and-network-labs): lab writeups from my Linux and networking coursework (being filled in)
 
 ## Elsewhere
 
