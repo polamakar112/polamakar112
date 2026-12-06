@@ -10,7 +10,7 @@ Final-year Cybersecurity student at Beni Suef National University, Faculty of Co
 
 ## Coursework and certificates
 
-- NTI: Penetration Testing and Application Security (G7)
+- NTI: Penetration Testing and Application Security
 - ITI: Cyber Security, 126 hours
 - Cisco NetAcad: Introduction to Cybersecurity, November 2026
 - Also completed: Ethical Hacking, Network Security, Red Hat, Virtualization, Huawei, Computer Network Fundamentals
@@ -22,4 +22,3 @@ Final-year Cybersecurity student at Beni Suef National University, Faculty of Co
 ## Elsewhere
 
 - LinkedIn: [pola-makar-3a4a01387](https://www.linkedin.com/in/pola-makar-3a4a01387)
-- Email: mqarbwla@gmail.com
